@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fa">
+{% load static tailwind_tags %}
+<head>
+    {% tailwind_css %}
+    <meta charset="UTF-8">
+    <title>داشبورد مدیریت</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+<div class="container mx-auto p-6">
+    <h1 class="text-3xl font-bold mb-6">داشبورد مدیریت</h1>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- کارت کاربران -->
+        <div class="bg-blue-500 text-white rounded-lg shadow p-6">
+            <h2 class="text-xl font-semibold">کاربران</h2>
+            <p class="text-3xl mt-2">{{ user_count }}</p>
+        </div>
+
+        <!-- کارت سفارش‌ها -->
+        <div class="bg-green-500 text-white rounded-lg shadow p-6">
+            <h2 class="text-xl font-semibold">سفارش‌ها</h2>
+            <p class="text-3xl mt-2">{{ order_count }}</p>
+        </div>
+
+        <!-- کارت درآمد کل -->
+        <div class="bg-yellow-500 text-white rounded-lg shadow p-6">
+            <h2 class="text-xl font-semibold">درآمد کل</h2>
+            <p class="text-3xl mt-2">{{ total_revenue }}</p>
+        </div>
+    </div>
+
+    <!-- جدول نمونه -->
+    <div class="mt-8 bg-white rounded-lg shadow overflow-x-auto">
+        <table class="min-w-full divide-y divide-gray-200">
+            <thead class="bg-gray-50">
+            <tr>
+                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">کاربر</th>
+                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">ایمیل</th>
+                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">تاریخ ثبت</th>
+            </tr>
+            </thead>
+            <tbody class="bg-white divide-y divide-gray-200">
+            {% for user in users %}
+            <tr>
+                <td class="px-6 py-4 whitespace-nowrap">{{ user.name }}</td>
+                <td class="px-6 py-4 whitespace-nowrap">{{ user.email }}</td>
+                <td class="px-6 py-4 whitespace-nowrap">{{ user.created_at|date:"Y-m-d" }}</td>
+            </tr>
+            {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+</body>
+</html>

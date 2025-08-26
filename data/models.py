@@ -1,6 +1,7 @@
 from django.contrib.auth.models import AbstractUser
 from django.core.validators import MinValueValidator, MaxValueValidator
 from django.db import models
+from django.utils.translation.template import blankout
 
 
 # Create your models here.
@@ -66,10 +67,11 @@ class Post(models.Model):
 
 class User(AbstractUser):
     age = models.PositiveIntegerField(default=0)
-    id_code = models.IntegerField(
+    id_code = models.IntegerField(blank=True, null=True,
         validators=[
             MinValueValidator(1),
             MaxValueValidator(9999999999)
+
         ]
 
         , unique=True)
