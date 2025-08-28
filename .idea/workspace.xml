@@ -5,15 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ad445e42-6a1a-4542-96ad-7445977cf94c" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/templates/creat_post.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/templates/dashbord_show_post.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/templates/post_detail.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources/cfd4ae92-a935-4e81-b000-dd3cc110a010.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/cfd4ae92-a935-4e81-b000-dd3cc110a010.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/dashboard/url.py" beforeDir="false" afterPath="$PROJECT_DIR$/dashboard/url.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/dashboard/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/dashboard/views.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/templates/dashbord.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/dashbord.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/templates/creat_post.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/creat_post.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/theme/static/css/dist/styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/theme/static/css/dist/styles.css" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -160,6 +155,12 @@
       <workItem from="1756373396713" duration="84000" />
       <workItem from="1756373500067" duration="1113000" />
       <workItem from="1756374663733" duration="2137000" />
+      <workItem from="1756376895111" duration="717000" />
+      <workItem from="1756377890782" duration="644000" />
+      <workItem from="1756378562029" duration="98000" />
+      <workItem from="1756378688398" duration="10000" />
+      <workItem from="1756378712238" duration="149000" />
+      <workItem from="1756378925641" duration="375000" />
     </task>
     <servers />
   </component>
