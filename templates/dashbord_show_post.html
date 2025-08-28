@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+{% load static tailwind_tags %}
+<head>
+    {% tailwind_css %}
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<div class="max-w-5xl mx-auto p-6">
+    <h1 class="text-3xl font-bold mb-8 text-gray-800">📌 لیست پست‌ها</h1>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {% for item in posts %}
+            <div class="bg-white shadow-md rounded-2xl p-5 border hover:shadow-lg transition">
+                <!-- عنوان پست -->
+                <h2 class="text-xl font-semibold text-blue-600 mb-2">{{ item.title }}</h2>
+
+                <!-- محتوا (مختصر شده) -->
+                <p class="text-gray-700 text-sm mb-3 break-words whitespace-normal overflow-hidden">
+                    {{ item.content }}
+                </p>
+
+                <!-- تاریخ -->
+                <div class="flex justify-between items-center text-xs text-gray-500">
+                    <span>تاریخ: {{ item.created_at|date:"Y-m-d" }}</span>
+                    <a href="{% url 'post_detail' item.slug %}" class="text-blue-500 hover:underline">
+                        ادامه مطلب
+                    </a>
+                </div>
+            </div>
+        {% empty %}
+            <p class="text-gray-500 col-span-3">هیچ پستی وجود ندارد.</p>
+        {% endfor %}
+    </div>
+</div>
+
+</body>
+</html>

@@ -5,14 +5,16 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ad445e42-6a1a-4542-96ad-7445977cf94c" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/dashboard/url.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/templates/dashbord.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/creat_post.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/dashbord_show_post.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/post_detail.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/cfd4ae92-a935-4e81-b000-dd3cc110a010.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/cfd4ae92-a935-4e81-b000-dd3cc110a010.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DjangoProject/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/DjangoProject/settings.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DjangoProject/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/DjangoProject/urls.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/admin.py" beforeDir="false" afterPath="$PROJECT_DIR$/data/admin.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/data/models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/dashboard/url.py" beforeDir="false" afterPath="$PROJECT_DIR$/dashboard/url.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/dashboard/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/dashboard/views.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/templates/dashbord.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/dashbord.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/theme/static/css/dist/styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/theme/static/css/dist/styles.css" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -22,8 +24,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="HTML File" />
         <option value="Python Script" />
+        <option value="HTML File" />
       </list>
     </option>
   </component>
@@ -117,7 +119,47 @@
       <workItem from="1756231325271" duration="2896000" />
       <workItem from="1756236818778" duration="1434000" />
       <workItem from="1756238298297" duration="68000" />
-      <workItem from="1756238475201" duration="1299000" />
+      <workItem from="1756238475201" duration="1446000" />
+      <workItem from="1756240607236" duration="4000" />
+      <workItem from="1756242173762" duration="14000" />
+      <workItem from="1756242742526" duration="66000" />
+      <workItem from="1756243635458" duration="131000" />
+      <workItem from="1756243860790" duration="253000" />
+      <workItem from="1756244142147" duration="34000" />
+      <workItem from="1756271297189" duration="299000" />
+      <workItem from="1756271844823" duration="115000" />
+      <workItem from="1756271983838" duration="472000" />
+      <workItem from="1756272492478" duration="99000" />
+      <workItem from="1756272613093" duration="5818000" />
+      <workItem from="1756279296727" duration="16000" />
+      <workItem from="1756280121332" duration="3000" />
+      <workItem from="1756296116254" duration="77000" />
+      <workItem from="1756296250439" duration="152000" />
+      <workItem from="1756296434957" duration="35000" />
+      <workItem from="1756296480368" duration="26000" />
+      <workItem from="1756296521860" duration="91000" />
+      <workItem from="1756296623823" duration="26000" />
+      <workItem from="1756296667328" duration="12000" />
+      <workItem from="1756296693417" duration="54000" />
+      <workItem from="1756296756904" duration="56000" />
+      <workItem from="1756296830591" duration="11000" />
+      <workItem from="1756296853452" duration="551000" />
+      <workItem from="1756304068384" duration="1294000" />
+      <workItem from="1756305399342" duration="16000" />
+      <workItem from="1756305430437" duration="490000" />
+      <workItem from="1756305975070" duration="8000" />
+      <workItem from="1756306051030" duration="2102000" />
+      <workItem from="1756308219770" duration="1288000" />
+      <workItem from="1756309689646" duration="38000" />
+      <workItem from="1756310024254" duration="281000" />
+      <workItem from="1756364198401" duration="520000" />
+      <workItem from="1756367669829" duration="176000" />
+      <workItem from="1756367883508" duration="24000" />
+      <workItem from="1756368174333" duration="5086000" />
+      <workItem from="1756373335906" duration="50000" />
+      <workItem from="1756373396713" duration="84000" />
+      <workItem from="1756373500067" duration="1113000" />
+      <workItem from="1756374663733" duration="2137000" />
     </task>
     <servers />
   </component>
