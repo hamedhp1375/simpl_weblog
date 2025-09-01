@@ -60,11 +60,40 @@ def create_post(request):
                 )
                 New_post.tag.set(tags)
                 New_post.save()
-                return HttpResponse("پست با موفقیت ساخته شد")
+                return redirect("post_show")
             except Exception as e:
                 return HttpResponse("فقط post مجاز است")
+def delete_post(request, slugg):
+    deleted_post = get_object_or_404(Post, slug=slugg)
+    deleted_post.delete()
+    return redirect("post_show")
 
 
+def author_show (request):
+    authors = Author.objects.all()
+    return render(request, "author_show.html", {"authors": authors})
+
+def form_author(request):
+    return render(request, "form_author.html")
+
+
+def create_author(request):
+    if request.method == "POST":
+        name = request.POST.get("name")
+        lastname = request.POST.get("lastname")
+        email = request.POST.get("email")
+        new_author = Author.objects.create(
+            name=name,
+            lastname=lastname,
+            email=email,
+        )
+        new_author.save()
+        return redirect("author_show")
+
+def delete_author(request, id):
+    author = get_object_or_404(Author, id=id)
+    author.delete()
+    return redirect("author_show")
 
 
 

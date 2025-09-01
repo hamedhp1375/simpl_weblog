@@ -1,39 +1,60 @@
-<!DOCTYPE html>
-<html lang="en">
-{% load static tailwind_tags %}
-<head>
-    {% tailwind_css %}
-    <meta charset="UTF-8">
-    <title>Title</title>
-</head>
-<body>
-<div class="max-w-5xl mx-auto p-6">
-    <h1 class="text-3xl font-bold mb-8 text-gray-800">📌 لیست پست‌ها</h1>
+{% extends "navbar.html" %}
+{% block title %}
+    لیست پست‌ها
+{% endblock %}
+{% block content %}
 
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        {% for item in posts %}
-            <div class="bg-white shadow-md rounded-2xl p-5 border hover:shadow-lg transition">
-                <!-- عنوان پست -->
-                <h2 class="text-xl font-semibold text-blue-600 mb-2">{{ item.title }}</h2>
+    <div class="max-w-6xl mx-auto p-6">
+        <!-- تیتر صفحه -->
+        <h1 class="text-3xl font-extrabold mb-8 text-gray-800 flex items-center gap-2">
+            📌 <span>لیست پست‌ها</span>
+        </h1>
 
-                <!-- محتوا (مختصر شده) -->
-                <p class="text-gray-700 text-sm mb-3 break-words whitespace-normal overflow-hidden">
-                    {{ item.content }}
-                </p>
+        <!-- دکمه‌ها -->
+        <div class="flex gap-4 mb-8">
+            <a href="{% url 'dashboard' %}"
+               class="px-4 py-2 rounded-xl bg-gray-200 text-gray-800 font-medium hover:bg-gray-300 transition">
+                خانه
+            </a>
+            <a href="{% url 'create_post' %}"
+               class="px-4 py-2 rounded-xl bg-blue-600 text-white font-medium hover:bg-blue-700 transition">
+                افزودن پست ➕
+            </a>
+        </div>
 
-                <!-- تاریخ -->
-                <div class="flex justify-between items-center text-xs text-gray-500">
-                    <span>تاریخ: {{ item.created_at|date:"Y-m-d" }}</span>
-                    <a href="{% url 'post_detail' item.slug %}" class="text-blue-500 hover:underline">
-                        ادامه مطلب
-                    </a>
+        <!-- کارت‌ها -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {% for item in posts %}
+                <div class="bg-white shadow-md rounded-2xl p-5 border border-gray-200 hover:shadow-xl hover:border-blue-300 transition">
+
+                    <!-- عنوان پست -->
+                    <h2 class="text-xl font-bold text-blue-600 mb-3 truncate">
+                        {{ item.title }}
+                    </h2>
+
+                    <!-- محتوا (مختصر) -->
+                    <p class="text-gray-700 text-sm mb-4 line-clamp-3">
+                        {{ item.content }}
+                    </p>
+
+                    <!-- تاریخ و ادامه مطلب -->
+                    <div class="flex justify-between items-center text-xs text-gray-500">
+                        <span>📅 {{ item.updated|date:"Y-m-d" }}</span>
+                        <a href="{% url 'post_detail' item.slug %}"
+                           class="text-blue-500 font-medium hover:underline">
+                            ادامه مطلب →
+                        </a>
+                        <a href="{% url 'delete_post' item.slug %}"
+                           class="inline-block mt-6 px-4 py-2 bg-red-600 text-white rounded-xl hover:bg-red-700 transition">
+                            🗑 حذف پست
+                        </a>
+
+                    </div>
                 </div>
-            </div>
-        {% empty %}
-            <p class="text-gray-500 col-span-3">هیچ پستی وجود ندارد.</p>
-        {% endfor %}
+            {% empty %}
+                <p class="text-gray-500 col-span-3 text-center text-lg">هیچ پستی وجود ندارد.</p>
+            {% endfor %}
+        </div>
     </div>
-</div>
 
-</body>
-</html>
+{% endblock %}

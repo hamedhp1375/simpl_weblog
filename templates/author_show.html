@@ -1,0 +1,43 @@
+{% extends "navbar.html" %}
+{% block title %} لیست نویسنده‌ها {% endblock %}
+{% block content %}
+
+<div class="max-w-5xl mx-auto p-6">
+
+    <!-- عنوان و دکمه افزودن نویسنده -->
+    <div class="flex flex-col sm:flex-row justify-between items-center mb-8">
+        <h1 class="text-3xl font-bold text-gray-800 mb-4 sm:mb-0">✍ لیست نویسنده‌ها</h1>
+        <a href="{% url 'form_author' %}"
+           class="px-5 py-2 bg-green-600 text-white rounded-xl hover:bg-green-700 transition font-medium shadow-md">
+            ➕ افزودن نویسنده
+        </a>
+    </div>
+
+    <!-- کارت‌های نویسنده‌ها -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {% for author in authors %}
+            <div class="bg-white shadow-md rounded-2xl p-6 border border-gray-200 hover:shadow-lg transition flex flex-col justify-between">
+
+                <div>
+                    <h2 class="text-xl font-semibold text-blue-600 mb-1">{{ author.name }}</h2>
+                    <h3 class="text-lg font-medium text-blue-500 mb-2">{{ author.lastname }}</h3>
+                    <p class="text-gray-700 text-sm mb-2">📧 ایمیل: {{ author.email }}</p>
+                    <p class="text-gray-500 text-xs">🕒 ایجاد شده: {{ author.created|date:"Y-m-d" }}</p>
+                </div>
+
+                <form action="{% url 'delete_author' author.id %}" method="POST" class="mt-4">
+                    {% csrf_token %}
+                    <button type="submit"
+                            class="w-full py-2 bg-red-600 text-white rounded-xl hover:bg-red-700 transition font-medium shadow-sm">
+                        🗑 حذف نویسنده
+                    </button>
+                </form>
+
+            </div>
+        {% empty %}
+            <p class="text-gray-500 col-span-3">هیچ نویسنده‌ای وجود ندارد.</p>
+        {% endfor %}
+    </div>
+</div>
+
+{% endblock %}
